@@ -1,22 +1,18 @@
-import { NextResponse } from 'next/server'
-import { createClient } from '@/lib/supabase/server'
+import { NextRequest, NextResponse } from 'next/server'
 import { stripe } from '@/lib/stripe'
+import type { LocalCartItem } from '@/lib/cart'
 
-export async function POST() {
-  const supabase = await createClient()
-  const { data: { user } } = await supabase.auth.getUser()
+export async function POST(req: NextRequest) {
+  if (!process.env.STRIPE_SECRET_KEY) {
+    return NextResponse.json({ error: 'Stripe is not configured yet.' }, { status: 503 })
+  }
 
-  if (!user) return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
+  const { items }: { items: LocalCartItem[] } = await req.json()
 
-  const { data: cartItems } = await supabase
-    .from('cart_items')
-    .select('*, product:products(*)')
-    .eq('user_id', user.id)
-
-  if (!cartItems || cartItems.length === 0)
+  if (!items || items.length === 0)
     return NextResponse.json({ error: 'Cart is empty' }, { status: 400 })
 
-  const lineItems = cartItems.map(item => ({
+  const lineItems = items.map(item => ({
     price_data: {
       currency: 'usd',
       product_data: {
@@ -29,16 +25,14 @@ export async function POST() {
     quantity: item.quantity,
   }))
 
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000'
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3001'
 
   const session = await stripe.checkout.sessions.create({
     payment_method_types: ['card'],
     line_items: lineItems,
     mode: 'payment',
-    success_url: `${siteUrl}/checkout/success?session_id={CHECKOUT_SESSION_ID}`,
+    success_url: `${siteUrl}/checkout/success`,
     cancel_url: `${siteUrl}/cart`,
-    metadata: { user_id: user.id },
-    customer_email: user.email,
   })
 
   return NextResponse.json({ url: session.url })

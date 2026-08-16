@@ -35,7 +35,7 @@ export default function CartPage() {
     const res = await fetch('/api/checkout', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ items: cartItems }) })
     const { url, error } = await res.json()
     if (url) window.location.href = url
-    else { alert(error ?? 'Checkout failed'); setCheckingOut(false) }
+    else { alert(error ?? 'Checkout failed. Make sure Stripe is configured.'); setCheckingOut(false) }
   }
 
   const total = cartItems.reduce((sum, i) => sum + i.product.price * i.quantity, 0)
