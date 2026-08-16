@@ -6,8 +6,8 @@ import Navbar from '@/components/Navbar'
 const geist = Geist({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'ShopNext',
-  description: 'A modern shopping experience',
+  title: "Aditi's ShopNext",
+  description: 'A modern shopping experience by Aditi',
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
