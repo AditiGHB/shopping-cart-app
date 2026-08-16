@@ -1,0 +1,202 @@
+[
+  {
+    "id": "1",
+    "name": "Wireless Headphones",
+    "description": "Premium noise-cancelling over-ear headphones with 30hr battery.",
+    "price": 79.99,
+    "image_url": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400",
+    "stock": 50,
+    "category": "Electronics",
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "2",
+    "name": "Mechanical Keyboard",
+    "description": "Compact TKL mechanical keyboard with blue switches and RGB backlight.",
+    "price": 129.99,
+    "image_url": "https://images.unsplash.com/photo-1595044426077-d36d9236d54a?w=400",
+    "stock": 30,
+    "category": "Electronics",
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "3",
+    "name": "Leather Wallet",
+    "description": "Slim genuine leather bifold wallet with RFID blocking.",
+    "price": 39.99,
+    "image_url": "https://images.unsplash.com/photo-1517254456976-e7e9dbf1a616?w=400",
+    "stock": 100,
+    "category": "Accessories",
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "4",
+    "name": "Running Shoes",
+    "description": "Lightweight breathable running shoes with cushioned sole.",
+    "price": 89.99,
+    "image_url": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400",
+    "stock": 25,
+    "category": "Footwear",
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "5",
+    "name": "Stainless Water Bottle",
+    "description": "Insulated 32oz bottle keeps drinks cold 24hr, hot 12hr.",
+    "price": 34.99,
+    "image_url": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400",
+    "stock": 75,
+    "category": "Home",
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "6",
+    "name": "Desk Lamp",
+    "description": "LED desk lamp with adjustable brightness, USB charging port.",
+    "price": 49.99,
+    "image_url": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=400",
+    "stock": 40,
+    "category": "Home",
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "7",
+    "name": "Sunglasses",
+    "description": "Polarized UV400 protection sunglasses with metal frame.",
+    "price": 59.99,
+    "image_url": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400",
+    "stock": 60,
+    "category": "Accessories",
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "8",
+    "name": "Backpack",
+    "description": "30L waterproof hiking backpack with laptop compartment.",
+    "price": 69.99,
+    "image_url": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400",
+    "stock": 45,
+    "category": "Accessories",
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "9",
+    "name": "Wireless Mouse",
+    "description": "Ergonomic wireless mouse with silent clicks and 12-month battery life.",
+    "price": 44.99,
+    "image_url": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=400",
+    "stock": 55,
+    "category": "Electronics",
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "10",
+    "name": "Portable Charger",
+    "description": "20,000mAh power bank with fast charging and dual USB-C ports.",
+    "price": 54.99,
+    "image_url": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=400",
+    "stock": 80,
+    "category": "Electronics",
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "11",
+    "name": "Smart Watch",
+    "description": "Fitness smartwatch with heart rate monitor, GPS, and 7-day battery.",
+    "price": 199.99,
+    "image_url": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400",
+    "stock": 20,
+    "category": "Electronics",
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "12",
+    "name": "Sneakers",
+    "description": "Classic canvas sneakers with cushioned insole, available in multiple colours.",
+    "price": 64.99,
+    "image_url": "https://images.unsplash.com/photo-1463100099107-aa0980c362e6?w=400",
+    "stock": 35,
+    "category": "Footwear",
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "13",
+    "name": "Leather Boots",
+    "description": "Full-grain leather ankle boots with rubber sole, water-resistant.",
+    "price": 149.99,
+    "image_url": "https://images.unsplash.com/photo-1542840410-2316-4e37-8b37-5b7f4e61b7e5?w=400",
+    "stock": 18,
+    "category": "Footwear",
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "14",
+    "name": "Yoga Mat",
+    "description": "Non-slip 6mm thick yoga mat with carrying strap, eco-friendly material.",
+    "price": 29.99,
+    "image_url": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=400",
+    "stock": 60,
+    "category": "Sports",
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "15",
+    "name": "Resistance Bands Set",
+    "description": "Set of 5 resistance bands for strength training, stretching and rehab.",
+    "price": 24.99,
+    "image_url": "https://images.unsplash.com/photo-1598289431512-b97b0917affc?w=400",
+    "stock": 90,
+    "category": "Sports",
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "16",
+    "name": "Dumbbell Set",
+    "description": "Adjustable dumbbells 5–25kg, space-saving design for home workouts.",
+    "price": 179.99,
+    "image_url": "https://images.unsplash.com/photo-1590487988256-9ed24133863e?w=400",
+    "stock": 12,
+    "category": "Sports",
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "17",
+    "name": "Scented Candle Set",
+    "description": "Set of 3 soy wax candles in lavender, vanilla and cedarwood.",
+    "price": 32.99,
+    "image_url": "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b7?w=400",
+    "stock": 70,
+    "category": "Home",
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "18",
+    "name": "Throw Blanket",
+    "description": "Soft knitted throw blanket 150×200cm, machine washable.",
+    "price": 44.99,
+    "image_url": "https://images.unsplash.com/photo-1580301762395-21ce84d00bc6?w=400",
+    "stock": 50,
+    "category": "Home",
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "19",
+    "name": "Baseball Cap",
+    "description": "Unstructured six-panel cap with adjustable strap, 100% cotton.",
+    "price": 22.99,
+    "image_url": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=400",
+    "stock": 85,
+    "category": "Accessories",
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "20",
+    "name": "Leather Belt",
+    "description": "Genuine leather dress belt with brushed silver buckle.",
+    "price": 34.99,
+    "image_url": "https://images.unsplash.com/photo-1624222247344-550fb60fe8ff?w=400",
+    "stock": 65,
+    "category": "Accessories",
+    "created_at": "2024-01-01T00:00:00Z"
+  }
+]
