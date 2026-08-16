@@ -24,7 +24,7 @@
     "name": "Leather Wallet",
     "description": "Slim genuine leather bifold wallet with RFID blocking.",
     "price": 39.99,
-    "image_url": "https://images.unsplash.com/photo-1517254456976-e7e9dbf1a616?w=400",
+    "image_url": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=400",
     "stock": 100,
     "category": "Accessories",
     "created_at": "2024-01-01T00:00:00Z"
@@ -124,7 +124,7 @@
     "name": "Leather Boots",
     "description": "Full-grain leather ankle boots with rubber sole, water-resistant.",
     "price": 149.99,
-    "image_url": "https://images.unsplash.com/photo-1542840410-2316-4e37-8b37-5b7f4e61b7e5?w=400",
+    "image_url": "https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=400",
     "stock": 18,
     "category": "Footwear",
     "created_at": "2024-01-01T00:00:00Z"

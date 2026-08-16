@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
 import { getCart, updateCartItem, removeFromCart, type LocalCartItem } from '@/lib/cart'
-import { ShoppingBag, Trash2, Minus, Plus } from 'lucide-react'
+import { ShoppingBag, Trash2, Minus, Plus, ArrowLeft } from 'lucide-react'
 
 export default function CartPage() {
   const [cartItems, setCartItems] = useState<LocalCartItem[]>([])
@@ -53,7 +53,12 @@ export default function CartPage() {
 
   return (
     <div>
-      <h1 className="text-2xl font-bold text-gray-900 mb-6">Shopping Cart</h1>
+      <div className="flex items-center justify-between mb-6">
+        <h1 className="text-2xl font-bold text-gray-900">Shopping Cart</h1>
+        <Link href="/" className="flex items-center gap-1 text-sm text-gray-500 hover:text-indigo-600 transition-colors">
+          <ArrowLeft size={16} /> Continue Shopping
+        </Link>
+      </div>
 
       <div className="grid lg:grid-cols-3 gap-6">
         <div className="lg:col-span-2 space-y-3">
