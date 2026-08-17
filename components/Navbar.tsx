@@ -5,7 +5,7 @@ import { useEffect, useState } from 'react'
 import { createClient } from '@/lib/supabase/client'
 import { getCartCount } from '@/lib/cart'
 import type { User } from '@supabase/supabase-js'
-import { ShoppingCart, User as UserIcon, LogOut, Package } from 'lucide-react'
+import { ShoppingCart, User as UserIcon, LogOut, Package, Gamepad2 } from 'lucide-react'
 
 export default function Navbar() {
   const [user, setUser] = useState<User | null>(null)
@@ -37,6 +37,9 @@ export default function Navbar() {
     <nav className="bg-white border-b border-gray-200 sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-4 flex items-center justify-between h-16">
         <Link href="/" className="text-xl font-bold text-indigo-600">Aditi&apos;s ShopNext</Link>
+        <Link href="/game" className="flex items-center gap-1 text-sm text-gray-500 hover:text-indigo-600 ml-4">
+          <Gamepad2 size={16} /> Game
+        </Link>
 
         <div className="flex items-center gap-4">
           {user ? (
